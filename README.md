@@ -12,12 +12,12 @@
 
 ###
 
-<p data-importer="text" align="left">My name is Daniel, I'm a developer C++, and I study Rust</p>
+<p data-importer="text" align="left">My name is Daniel, I'm a C++ developer , and I study Rust</p>
 
 ###
 
 <div data-importer="image" align="left">
-  <img data-importer="image" height="200" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3p0aG45emwzNHpvMmhqNnB1d2wzNDhnbnNhemRwemxvM3N4Y2VoaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xThuWemKXhLNfhUdeU/giphy.gif"  />
+  <img data-importer="image" height="200" src="https://media.tenor.com/-BjTGPdDJNAAAAAi/cpp-cplusplus.gif"  />
 </div>
 
 ###
