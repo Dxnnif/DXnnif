@@ -12,7 +12,7 @@
 
 ###
 
-<p data-importer="text" align="left">My name is Daniel, I'm a C++ developer , and I study Rust</p>
+<p data-importer="text" align="left">My name is Daniel, I'm a C++ developer, and I studying the Rust programming language</p>
 
 ###
 
