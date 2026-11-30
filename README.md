@@ -12,7 +12,7 @@
 
 ###
 
-<p data-importer="text" align="left">My name is Daniel, and I'm a developer C++</p>
+<p data-importer="text" align="left">My name is Daniel, and I'm a C++ developer</p>
 
 ###
 
