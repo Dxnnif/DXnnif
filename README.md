@@ -13,7 +13,7 @@
 ###
 
 <div data-importer="image" align="center">
-  <img data-importer="image" height="200" src="https://i.pinimg.com/736x/73/d5/56/73d556af12c4ac30b256533de1bd2d31.jpg"  />
+  <img data-importer="image" height="200" src="https://i.pinimg.com/1200x/d4/1a/02/d41a0292b57b9197f629c97a6bb3bdc8.jpg"  />
 </div>
 
 ###
@@ -33,6 +33,8 @@
 <h3 data-importer="text" align="left">languages & skills</h3>
 
 ###
+
+<br clear="both">
 
 <div data-importer="techs" align="left">
   <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white&style=for-the-badge" height="40" alt="rust logo"  />
