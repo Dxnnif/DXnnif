@@ -43,18 +43,18 @@
   <img width="5" />
   <img src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=black&style=for-the-badge" height="40" alt="php logo"  />
   <img width="5" />
-  <img src="https://img.shields.io/badge/GNU Bash-4EAA25?logo=gnubash&logoColor=white&style=for-the-badge" height="40" alt="bash logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="bash logo"  />
   <img width="5" />
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=for-the-badge" height="40" alt="git logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
   <img width="5" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge" height="40" alt="linux logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
   <img width="5" />
-  <img src="https://img.shields.io/badge/Neovim-57A143?logo=neovim&logoColor=black&style=for-the-badge" height="40" alt="neovim logo"  />
+  <img src="https://skillicons.dev/icons?i=neovim" height="40" alt="neovim logo"  />
 </div>
 
 ###
 
-<p data-importer="text" align="left">-  Rust is my actual primary language, I'm learning Rust and I don't know much of the language<br>___________________________________________________________________________<br><br>- C++ is my favorite language, but she's crazy, is my favorite language because it's a lot of fun<br>___________________________________________________________________________<br><br>- Lua and bash is my script language, I create script with her, it's just this ;-; I like Lua and bash<br>___________________________________________________________________________<br><br>- Php is a very nice language, I really like this language, the elephpant is my favorite mascot</p>
+<p data-importer="text" align="left">-  Rust is my actual primary language, I'm learning Rust and I don't know much of the language now. 🫪<br><br>- C++ is my favorite language, but she's crazy, is my favorite language because it's a lot of fun. 🫪<br><br>- Lua and bash is my script language, I create script with her, it's just this ;-; I really like Lua and bash. 🫪<br><br>- Php is a very nice language, I really like this language, the elephpant is my favorite mascot in world of programming. 🫪</p>
 
 ###
 
